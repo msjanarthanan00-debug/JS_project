@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Student Grade Calculator</h1>
+
+    <form id="gradeForm" novalidate>
+      <div class="pair">
+        <label>Student name <input id="name" autocomplete="off"></label>
+        <label>Roll number <input id="roll" autocomplete="off"></label>
+      </div>
+      <h2>Marks (out of 100)</h2>
+      <div id="subjects"></div>
+      <button type="button" id="addSubject" class="plain">Add subject</button>
+      <p id="error" role="alert"></p>
+      <button type="submit">Calculate grade</button>
+      <button type="reset" class="plain">Clear form</button>
+    </form>
+
+    <section id="result" hidden aria-live="polite">
+      <div>
+        <h2 id="rName"></h2>
+        <p id="rSummary"></p>
+        <p id="rBest"></p>
+      </div>
+      <div id="stamp"></div>
+    </section>
+
+    <section>
+      <h2>Saved results</h2>
+      <p id="empty">No results yet. Calculate a grade to add one.</p>
+      <div class="scroll">
+        <table id="table" hidden>
+          <thead><tr><th>Roll</th><th>Name</th><th>Total</th><th>%</th><th>Grade</th><th>Result</th><th></th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
